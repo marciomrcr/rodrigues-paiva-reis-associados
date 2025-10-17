@@ -1,0 +1,63 @@
+{
+  "title": "Como Funciona Nosso Atendimento",
+  "subtitle": "Processo Transparente e Eficiente",
+  "steps": [
+    {
+      "id": 1,
+      "title": "Agendamento",
+      "subtitle": "Hora marcada",
+      "description": "Entre em contato conosco através dos nossos canais de atendimento. Agendaremos uma consulta no melhor horário para você.",
+      "icon": "Calendar",
+      "image": "/images/step-1-agendamento.jpg",
+      "details": [
+        "Atendimento por telefone ou WhatsApp",
+        "Horários flexíveis",
+        "Consulta presencial ou online",
+        "Primeira consulta esclarecedora"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Atendimento Personalizado",
+      "subtitle": "Análise detalhada",
+      "description": "Nossa equipe dedicará tempo exclusivo para entender sua situação, analisar documentos e esclarecer todas as suas dúvidas.",
+      "icon": "Users",
+      "image": "/images/step-2-atendimento.jpg",
+      "details": [
+        "Escuta ativa e empática",
+        "Análise completa da documentação",
+        "Esclarecimento de dúvidas",
+        "Orientação inicial gratuita"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Análise do Caso",
+      "subtitle": "Estratégia jurídica",
+      "description": "Realizamos um estudo aprofundado do seu caso, pesquisamos precedentes e elaboramos a melhor estratégia jurídica para sua situação.",
+      "icon": "Search",
+      "image": "/images/step-3-analise.jpg",
+      "details": [
+        "Pesquisa jurisprudencial",
+        "Análise de viabilidade",
+        "Elaboração de estratégia",
+        "Orçamento transparente"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Solução e Acompanhamento",
+      "subtitle": "Resultados efetivos",
+      "description": "Executamos a estratégia definida e mantemos você informado sobre cada etapa do processo até a conclusão do seu caso.",
+      "icon": "CheckCircle",
+      "image": "/images/step-4-solucao.jpg",
+      "details": [
+        "Execução da estratégia jurídica",
+        "Acompanhamento constante",
+        "Relatórios de andamento",
+        "Suporte pós-conclusão"
+      ]
+    }
+  ],
+  "commitment": "Nosso compromisso é com a transparência, eficiência e resultados. Cada etapa do processo é conduzida com o máximo profissionalismo e dedicação aos interesses do cliente."
+}

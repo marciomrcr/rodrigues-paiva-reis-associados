@@ -1,0 +1,43 @@
+{
+  "title": "Direito Civil",
+  "subtitle": "Soluções Completas para Questões Familiares e Patrimoniais",
+  "icon": "Home",
+  "description": "Atuamos em todas as áreas do Direito Civil com foco especial em Direito de Família, oferecendo suporte completo em momentos delicados da vida dos nossos clientes.",
+  "services": [
+    {
+      "name": "Direito de Família",
+      "description": "Divórcio, separação judicial e consensual"
+    },
+    {
+      "name": "Pensão Alimentícia",
+      "description": "Fixação, revisão e execução de alimentos"
+    },
+    {
+      "name": "Partilha de Bens",
+      "description": "Inventário e partilha em vida ou causa mortis"
+    },
+    {
+      "name": "Guarda de Filhos",
+      "description": "Guarda compartilhada, unilateral e regulamentação de visitas"
+    },
+    {
+      "name": "União Estável",
+      "description": "Reconhecimento e dissolução de união estável"
+    },
+    {
+      "name": "Direito das Sucessões",
+      "description": "Testamentos, inventários e planejamento sucessório"
+    },
+    {
+      "name": "Direito Associativo",
+      "description": "Constituição e assessoria a associações e entidades"
+    }
+  ],
+  "specialties": [
+    "Mediação familiar",
+    "Acordos extrajudiciais",
+    "Planejamento patrimonial",
+    "Contratos civis diversos",
+    "Responsabilidade civil"
+  ]
+}

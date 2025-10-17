@@ -1,0 +1,47 @@
+{
+  "title": "Entre em Contato",
+  "subtitle": "Atendimento com total discrição, privacidade e segurança jurídica",
+  "description": "Nossa equipe está pronta para atendê-lo com a atenção e o profissionalismo que seu caso merece. Entre em contato conosco através dos canais abaixo.",
+  "mainMessage": "\"Atendimento com total discrição, privacidade e segurança jurídica.\"",
+  "contacts": [
+    {
+      "type": "phone",
+      "icon": "Phone",
+      "label": "Telefone Principal",
+      "value": "(91) 98175-3359",
+      "link": "tel:+5591981753359",
+      "description": "Atendimento de segunda à sexta, das 8h às 18h"
+    },
+    {
+      "type": "whatsapp",
+      "icon": "MessageCircle",
+      "label": "WhatsApp",
+      "value": "(91) 98092-4511",
+      "link": "https://wa.me/5591980924511",
+      "description": "Disponível para mensagens 24h"
+    },
+    {
+      "type": "instagram",
+      "icon": "Instagram",
+      "label": "Instagram",
+      "value": "@paivarodriguesereis",
+      "link": "https://instagram.com/paivarodriguesereis",
+      "description": "Siga-nos para dicas jurídicas e novidades"
+    }
+  ],
+  "office": {
+    "address": "Rua dos Advogados, 123 - Centro",
+    "city": "Belém - PA",
+    "cep": "66010-000",
+    "businessHours": {
+      "weekdays": "Segunda à Sexta: 8h às 18h",
+      "saturday": "Sábado: 8h às 12h (apenas agendados)",
+      "sunday": "Domingo: Fechado"
+    }
+  },
+  "emergencyContact": {
+    "available": true,
+    "description": "Para casos urgentes, entre em contato através do WhatsApp",
+    "hours": "Disponível 24h para emergências"
+  }
+}

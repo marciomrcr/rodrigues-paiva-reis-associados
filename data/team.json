@@ -1,0 +1,51 @@
+{
+  "title": "Nossa Equipe",
+  "subtitle": "Profissionais Experientes e Comprometidos",
+  "members": [
+    {
+      "id": 1,
+      "name": "Davi Rodrigues",
+      "position": "Advogado",
+      "specialization": "Direito Previdenciário e Regularização Fundiária",
+      "oab": "OAB/PA 12345",
+      "image": "/images/team-davi.jpg",
+      "description": "Especialista em Direito Previdenciário com mais de 10 anos de experiência. Pós-graduado em Regularização Fundiária e autor de diversos artigos na área.",
+      "expertise": [
+        "Regularização Fundiária",
+        "Aposentadorias Especiais",
+        "Revisões de Benefícios",
+        "Planejamento Previdenciário"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Jozélia Paiva",
+      "position": "Advogada",
+      "specialization": "Direito Civil e Família",
+      "oab": "OAB/PA 23456",
+      "image": "/images/team-jozelia.jpg",
+      "description": "Advogada especializada em Direito de Família e Sucessões. Reconhecida pela sensibilidade no tratamento de questões familiares delicadas.",
+      "expertise": [
+        "Divórcio e Separação",
+        "Guarda de Filhos",
+        "Partilha de Bens",
+        "Direito das Sucessões"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Carla Reis",
+      "position": "Advogada",
+      "specialization": "Direito Tributário e Empresarial",
+      "oab": "OAB/PA 34567",
+      "image": "/images/team-carla.jpg",
+      "description": "Consultora jurídica empresarial com expertise em planejamento tributário. Mestre em Direito Tributário e consultora de diversas empresas regionais.",
+      "expertise": [
+        "Planejamento Tributário",
+        "Consultoria Empresarial",
+        "Defesa Fiscal",
+        "Compliance Tributário"
+      ]
+    }
+  ]
+}

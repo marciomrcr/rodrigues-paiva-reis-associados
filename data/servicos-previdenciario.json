@@ -1,0 +1,39 @@
+{
+  "title": "Direito Previdenciário",
+  "subtitle": "Especialização em Regularização Fundiária",
+  "icon": "Shield",
+  "description": "Nossa expertise em Direito Previdenciário abrange desde aposentadorias até questões complexas de regularização fundiária, garantindo seus direitos com segurança e eficiência.",
+  "services": [
+    {
+      "name": "Regularização Fundiária",
+      "description": "Especialidade do escritório em regularização de propriedades rurais e urbanas"
+    },
+    {
+      "name": "Aposentadorias",
+      "description": "Por tempo de contribuição, especial, por invalidez e rural"
+    },
+    {
+      "name": "Pensões",
+      "description": "Pensão por morte e auxílio-reclusão"
+    },
+    {
+      "name": "Auxílios Previdenciários",
+      "description": "Auxílio-doença, auxílio-acidente e salário-maternidade"
+    },
+    {
+      "name": "Revisões de Benefícios",
+      "description": "Revisão de valores e concessão de benefícios negados pelo INSS"
+    },
+    {
+      "name": "Planejamento Previdenciário",
+      "description": "Consultoria para otimização de contribuições e benefícios"
+    }
+  ],
+  "specialties": [
+    "Regularização de propriedades rurais",
+    "Usucapião rural e urbano",
+    "Titulação de terras",
+    "Demarcação de propriedades",
+    "Georreferenciamento"
+  ]
+}

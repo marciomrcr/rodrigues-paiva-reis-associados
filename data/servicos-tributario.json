@@ -1,0 +1,43 @@
+{
+  "title": "Direito Tributário e Empresarial",
+  "subtitle": "Consultoria Especializada para Pessoas Físicas e Jurídicas",
+  "icon": "Building",
+  "description": "Oferecemos soluções completas em Direito Tributário e Empresarial, auxiliando empresas e pessoas físicas na otimização fiscal e conformidade legal.",
+  "services": [
+    {
+      "name": "Planejamento Tributário",
+      "description": "Estruturação fiscal para redução legal da carga tributária"
+    },
+    {
+      "name": "Recuperação de Créditos",
+      "description": "Restituição e compensação de tributos pagos indevidamente"
+    },
+    {
+      "name": "Defesa em Autuações",
+      "description": "Contestação de multas e autos de infração"
+    },
+    {
+      "name": "Parcelamentos Fiscais",
+      "description": "Negociação de dívidas tributárias com programas de parcelamento"
+    },
+    {
+      "name": "Consultoria Empresarial",
+      "description": "Assessoria jurídica completa para empresas"
+    },
+    {
+      "name": "Constituição de Empresas",
+      "description": "Abertura e estruturação de pessoas jurídicas"
+    },
+    {
+      "name": "Contratos Empresariais",
+      "description": "Elaboração e revisão de contratos comerciais"
+    }
+  ],
+  "specialties": [
+    "ICMS, IPI, ISS e outros impostos",
+    "Contribuições previdenciárias",
+    "Imposto de Renda PF/PJ",
+    "Compliance tributário",
+    "Reorganização societária"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slides": [
+    {
+      "id": 1,
+      "title": "Rodrigues Paiva Reis & Associados",
+      "subtitle": "Excelência em Advocacia, Confiança em Resultados",
+      "description": "Escritório de advocacia com tradição em Direito Previdenciário, Civil e Tributário. Atendimento personalizado com total discrição e segurança jurídica.",
+      "image": "/images/hero-1.jpg",
+      "ctaText": "Agende sua consulta",
+      "ctaAction": "#contato"
+    },
+    {
+      "id": 2,
+      "title": "Direito Previdenciário",
+      "subtitle": "Especialistas em Regularização Fundiária",
+      "description": "Protegemos seus direitos previdenciários com expertise e dedicação. Nossa especialidade em regularização fundiária garante segurança para seu patrimônio.",
+      "image": "/images/hero-2.jpg",
+      "ctaText": "Saiba mais",
+      "ctaAction": "#servicos"
+    },
+    {
+      "id": 3,
+      "title": "Atendimento Personalizado",
+      "subtitle": "Sua Tranquilidade é Nossa Prioridade",
+      "description": "Cada caso é único. Por isso, oferecemos atendimento individualizado, respeitando as particularidades de cada situação com ética e profissionalismo.",
+      "image": "/images/hero-3.jpg",
+      "ctaText": "Fale conosco",
+      "ctaAction": "#contato"
+    }
+  ]
+}

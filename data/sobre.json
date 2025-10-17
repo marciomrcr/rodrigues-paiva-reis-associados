@@ -1,0 +1,24 @@
+{
+  "title": "Sobre Nós",
+  "subtitle": "Tradição, Ética e Excelência Jurídica",
+  "description": "O escritório Rodrigues Paiva Reis & Associados foi fundado com o compromisso de oferecer serviços jurídicos de excelência, pautados na ética, transparência e dedicação aos nossos clientes.",
+  "highlights": [
+    {
+      "icon": "Shield",
+      "title": "Tradição",
+      "description": "Anos de experiência e casos de sucesso no mercado jurídico brasileiro."
+    },
+    {
+      "icon": "Heart",
+      "title": "Ética",
+      "description": "Conduta profissional irrepreensível e compromisso com a verdade e justiça."
+    },
+    {
+      "icon": "Users",
+      "title": "Atendimento Personalizado",
+      "description": "Cada cliente recebe atenção dedicada e soluções sob medida para suas necessidades."
+    }
+  ],
+  "mainText": "Nossa equipe de advogados especializados está preparada para enfrentar os desafios mais complexos nas áreas de Direito Previdenciário, Civil e Tributário. Acreditamos que a advocacia vai muito além da aplicação da lei – ela representa a defesa dos direitos fundamentais e a busca pela justiça.",
+  "mission": "Proporcionar segurança jurídica aos nossos clientes através de um atendimento diferenciado, utilizando nossa expertise para alcançar os melhores resultados possíveis."
+}

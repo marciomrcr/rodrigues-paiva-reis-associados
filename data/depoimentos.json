@@ -1,0 +1,67 @@
+{
+  "title": "O Que Nossos Clientes Dizem",
+  "subtitle": "Confiança, Sigilo e Segurança Jurídica",
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Maria Silva",
+      "occupation": "Aposentada",
+      "city": "Belém - PA",
+      "rating": 5,
+      "text": "A equipe do escritório Rodrigues Paiva Reis foi fundamental para conseguir minha aposentadoria especial. O atendimento foi sempre muito profissional e transparente. Recomendo de olhos fechados!",
+      "highlight": "Confiança e transparência em todo o processo",
+      "case": "Aposentadoria Especial",
+      "image": "/images/client-maria.jpg"
+    },
+    {
+      "id": 2,
+      "name": "João Santos",
+      "occupation": "Empresário Rural",
+      "city": "Marabá - PA",
+      "rating": 5,
+      "text": "Precisava regularizar minha propriedade rural e encontrei no Dr. Davi um profissional excepcional. Toda a documentação foi tratada com sigilo absoluto e o resultado superou minhas expectativas.",
+      "highlight": "Sigilo absoluto e segurança jurídica garantida",
+      "case": "Regularização Fundiária",
+      "image": "/images/client-joao.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Ana Carolina",
+      "occupation": "Professora",
+      "city": "Santarém - PA",
+      "rating": 5,
+      "text": "Durante meu processo de divórcio, a Dra. Jozélia me deu todo o suporte necessário. Sua sensibilidade e profissionalismo tornaram um momento difícil muito mais tranquilo. Gratidão eterna!",
+      "highlight": "Sensibilidade e profissionalismo em momento delicado",
+      "case": "Divórcio Consensual",
+      "image": "/images/client-ana.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Roberto Lima",
+      "occupation": "Comerciante",
+      "city": "Castanhal - PA",
+      "rating": 5,
+      "text": "A Dra. Carla me ajudou com o planejamento tributário da minha empresa. O resultado foi uma economia significativa em impostos, sempre dentro da legalidade. Profissional de excelência!",
+      "highlight": "Economia tributária dentro da legalidade",
+      "case": "Planejamento Tributário",
+      "image": "/images/client-roberto.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Francisca Oliveira",
+      "occupation": "Funcionária Pública",
+      "city": "Altamira - PA",
+      "rating": 5,
+      "text": "Consegui a revisão do meu benefício previdenciário graças à dedicação da equipe. O atendimento foi sempre cordial e esclarecedor. Senti-me segura durante todo o processo.",
+      "highlight": "Segurança jurídica e atendimento esclarecedor",
+      "case": "Revisão de Benefício",
+      "image": "/images/client-francisca.jpg"
+    }
+  ],
+  "stats": {
+    "casesWon": "95%",
+    "clientSatisfaction": "98%",
+    "yearsExperience": "15+",
+    "specializations": "3"
+  }
+}
